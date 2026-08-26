@@ -1,0 +1,36 @@
+CARA MEMAKAI CAPTION STUDIO DI HP
+================================
+
+A. Agar bisa dibuka seperti aplikasi (disarankan)
+1. Unggah seluruh folder caption-foto-hd ke hosting HTTPS. Bisa memakai Netlify Drop, GitHub Pages, Vercel, atau hosting sendiri.
+2. Buka alamat website dari HP.
+3. Android / Chrome: tekan tombol "Pasang di HP" atau menu ⋮ > Instal aplikasi / Tambahkan ke layar utama.
+4. iPhone / Safari: tekan Bagikan > Tambahkan ke Layar Utama > Tambah.
+5. Setelah terpasang, buka dari ikon Caption Studio pada layar utama.
+
+B. Pemakaian mode Video 9:16 di HP
+1. Tempel link TikTok atau pilih video dari Galeri / File.
+2. Masukkan quotes.
+3. Preview otomatis muncul setelah bagian quotes agar mudah dilihat saat mengatur teks.
+4. Pilih template teks, warna, font, posisi, dan outline.
+5. Gunakan tombol cepat di bawah layar: Preview atau Ekspor.
+6. Setelah ekspor selesai, tekan Bagikan untuk menyimpan ke galeri atau mengirim ke aplikasi lain (jika didukung HP).
+
+CATATAN
+- Gunakan Chrome Android atau Safari iPhone versi terbaru.
+- Impor link TikTok memerlukan internet dan bergantung pada sumber video yang tersedia.
+- Gunakan hanya video milik sendiri atau yang sudah mendapat izin.
+- File lokal tetap diproses di perangkat. Mode video membutuhkan RAM yang cukup; tutup aplikasi lain bila video panjang.
+- PWA / mode aplikasi tidak aktif jika index.html dibuka langsung dari file ZIP. Website harus diakses lewat alamat HTTPS.
+
+
+KHUSUS REALME 5 PRO / HP LAMA
+1. Buka mode Video 9:16.
+2. Pada Mode hasil video, pilih "IG/TikTok MP4 · 720p · 24 fps".
+3. Mode ini menyusun tepat 24 frame per detik (bukan merekam preview real-time), lalu menyimpan MP4 H.264 + AAC.
+4. Tunggu sampai 100% dan jangan pindah aplikasi saat proses berlangsung.
+5. Pakai "Full HD" hanya jika butuh 1080p dan HP pemutar cukup kuat.
+
+Kenapa ini lebih lancar dan bisa diupload: hasil lama dapat berisi VP9/Opus atau WebM yang hanya diberi nama .mp4, serta frame rate turun menjadi sekitar 14–16 fps walaupun diminta 30 fps. Mode baru memakai 720 × 1280, 24 fps konstan, H.264 Baseline, AAC-LC, dan container MP4 asli agar decoder realme 5 Pro, Instagram, dan TikTok mengenalinya dengan benar.
+
+Setelah proses selesai, tekan "Bagikan MP4 ke IG/TikTok" lalu pilih Instagram atau TikTok. Jika encoder MP4 belum tersedia, perbarui Google Chrome melalui Play Store dan buka ulang aplikasi.
